@@ -94,6 +94,7 @@ function SmallOverlayCard({ post, href }: { post: SitePost; href: string }) {
         <span className="w-fit bg-[var(--magazine-accent)] px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.16em] text-white">
           {categoryOf(post)}
         </span>
+        <p className="mt-2 text-xs text-white/78">{SITE_CONFIG.name}</p>
         <h3 className="mt-4 text-2xl font-semibold leading-tight text-white">{post.title}</h3>
       </div>
     </Link>
@@ -109,6 +110,7 @@ function CompactEditorialCard({ post, href }: { post: SitePost; href: string }) 
       <div className="min-w-0">
         <p className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[var(--magazine-accent)]">{categoryOf(post)}</p>
         <h3 className="mt-3 text-3xl font-semibold leading-[1.05] text-[var(--magazine-ink)]">{post.title}</h3>
+        <p className="mt-3 text-sm font-semibold text-[var(--magazine-ink)]/76">{SITE_CONFIG.name}</p>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-[var(--magazine-ink)]/76">{getExcerpt(post, 150)}</p>
       </div>
     </Link>
@@ -123,6 +125,7 @@ function ImageFirstCard({ post, href }: { post: SitePost; href: string }) {
       </div>
       <div className="px-6 py-5 text-center">
         <p className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[var(--magazine-accent)]">{categoryOf(post)}</p>
+        <p className="mt-4 text-sm text-[var(--magazine-ink)]/62">By {SITE_CONFIG.name}</p>
         <h3 className="mx-auto mt-3 max-w-xl text-4xl font-semibold leading-[1.02] text-[var(--magazine-ink)]">{post.title}</h3>
       </div>
     </Link>
@@ -138,6 +141,7 @@ function HorizontalStory({ post, href }: { post: SitePost; href: string }) {
       <div className="min-w-0">
         <p className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[var(--magazine-accent)]">{categoryOf(post)}</p>
         <h3 className="mt-3 text-[2rem] font-semibold leading-[1.02] text-[var(--magazine-ink)]">{post.title}</h3>
+        <p className="mt-3 text-sm font-semibold text-[var(--magazine-ink)]/76">By {SITE_CONFIG.name}</p>
         <p className="mt-4 text-[15px] leading-7 text-[var(--magazine-ink)]/74">{getExcerpt(post, 140)}</p>
       </div>
     </Link>
